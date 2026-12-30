@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" id="myForm">
+        <input type="text" id="name">
+        <button type="text">submit</button>
+        <script>
+            var form=document.getElementById("myForm")
+            form.addEventListener("submit",function () {
+                var input=document.getElementById("name").value;
+
+                if (input==="") {
+                   event.preventDefault();
+                   alert("please enter Your name") 
+                } else {
+                    event.preventDefault()
+                    alert("Welcome" + input);
+                }
+            })
+        </script>
+    </form>
+</body>
+</html>
